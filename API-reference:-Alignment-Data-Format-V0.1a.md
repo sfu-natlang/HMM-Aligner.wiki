@@ -4,6 +4,8 @@ The data structure used to store alignments are not specifically defined as a cl
 
 Data of these formats will be seen passed to functions, methods of the Aligner.
 
+The description here is of module version 0.1a.
+
 # Alignment data format for entire sentence
 
 ## SentenceAlignment
