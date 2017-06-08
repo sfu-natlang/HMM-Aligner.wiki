@@ -4,6 +4,8 @@ The Aligner contains several available models that one could use instantly, but 
 
 Here are the descriptions of the `models` API, if you write your own model and wishes to use it with the Aligner, it will need to fit the API requirements described below.
 
+The description here is of module version 0.1a.
+
 # Where do I place the model file (MyModel.py)?
 
 In `src/models/`.
