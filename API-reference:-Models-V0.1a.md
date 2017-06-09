@@ -48,7 +48,7 @@ to check the APIs of all of the models at once.
 
 In addition, you can also add an evaluator of your choosing should you wish to evaluate your model.
 
-The provided evaluators are under `src/evaluators/`.
+The provided evaluators are under `src/evaluators/`. (You can also run them directly, see all options by `python EVALUATOR.py -h`)
 
 To do so, simply add the following line to your class:
 
