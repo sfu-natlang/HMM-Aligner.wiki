@@ -14,6 +14,10 @@ The description here is of module version 0.2a.
 
 Modules that require data format v0.1a can use v0.2a data.
 
+# Changes from v0.1a
+
+New data format adds support to alignment types.
+
 # Alignment data format for entire sentence
 
 ## SentenceAlignment
