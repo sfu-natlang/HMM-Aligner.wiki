@@ -2,7 +2,7 @@
 
 This is the API reference to the Aligner main programme (`src/aligner.py`).
 
-The description here is of main version 0.2a. (ibm-with-type branch)
+The description here is of main version 0.2a.
 
 # Options
 
