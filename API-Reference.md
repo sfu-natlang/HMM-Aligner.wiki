@@ -1,9 +1,11 @@
 # Introduction
 On this page one can find the API references of the latest version of master branch.
 
-[API reference(master) V0.3a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.3a)
+[API reference(master) V0.4a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.4a)
 
 API references of all versions of master branch are also available below:
+
+* [V0.4a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.4a)
 
 * [V0.3a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.3a)
 
@@ -15,11 +17,11 @@ API references of latest version on our other branches, including develop branch
 
 * Nothing
 
-# Current Version (V0.3a)
+# Current Version (V0.4a)
 
-## Changes (Comparing to 0.2a)
+## Changes (Comparing to 0.3a)
 
-* added config files to main programme. Everything else is the same.
+* support for models v0.3a
 
 ## Options
 
@@ -66,4 +68,4 @@ The descriptions of file formats supported by this version are [here](https://gi
 
 * [FileIO, File Format (V0.2a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-FileIO-V0.2a)
 
-* [API for Alignment Models (V0.2a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Models-V0.2a)
+* [API for Alignment Models (V0.3a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Models-V0.3a)
