@@ -14,6 +14,12 @@ The description here is of module version 0.3a.
 
 * [FileIO, File Format (V0.2a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-FileIO-V0.2a)
 
+# Compatibility
+
+* Specifications for Models of type 1 remain unchanged from 0.1a
+
+* Specifications for Models of type 2 remain unchanged from 0.2a 
+
 # Changes in v0.3a
 
 * removed dependencies of evaluators on test dataset.
