@@ -1,9 +1,11 @@
 # Introduction
-On this page one can find the API references of the latest version of master branch. (0.1a)
+On this page one can find the API references of the latest version of master branch.
 
-[API reference(master) V0.2a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.2a)
+[API reference(master) V0.3a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.3a)
 
 API references of all versions of master branch are also available below:
+
+* [V0.3a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.3a)
 
 * [V0.2a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.2a)
 
@@ -11,9 +13,13 @@ API references of all versions of master branch are also available below:
 
 API references of latest version on our other branches, including develop branch are available below. Please note that due to the fact that this project is still in development, APIs of versions below may change and it may take time for the API references to be updated accordingly.
 
-* [[0.3a feat/config-files] ](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.3a)
+* Nothing
 
-# Current Version (V0.2a)
+# Current Version (V0.3a)
+
+## Changes (Comparing to 0.2a)
+
+* added config files to main programme. Everything else is the same.
 
 ## Options
 
@@ -23,11 +29,36 @@ Run
 
 To see all options.
 
-# Dataset formats
+## Config file
+
+A sample config file is provided in `src\sample_config_file.ini`.
+
+The purpose of a config file is to provide information regarding specific testing and training data, instead of having to type all the options on the console.
+
+The config file is divided into 3 sections: General, TrainData, and TestData.
+
+    [General]
+    DataDirectory = ~/Data/
+    TargetLanguageSuffix = cn
+    SourceLanguageSuffix = en
+
+    [TrainData]
+    TextFilePrefix = train
+    TagFilePrefix = train.tags
+    AlignmentFileSuffix = wa
+
+    [TestData]
+    TextFilePrefix = test
+    TagFilePrefix = test.tags
+    Reference = FULLPATHTOFILE.WA
+
+The aligner will search for files that matches the prefix and suffix given above in the `DataDirectory`. Please note that currently `Reference` has to be the full path.
+
+## Dataset formats
 
 The descriptions of file formats supported by this version are [here](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-FileIO-V0.2a#file-formats).
 
-# Individual modules
+## Individual modules
 
 * [Alignment Data Format (V0.2a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Alignment-Data-Format-V0.2a)
 
