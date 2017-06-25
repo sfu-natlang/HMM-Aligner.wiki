@@ -10,6 +10,8 @@ The description here is of main version 0.5a.
 
 * added options to load and save trained models.
 
+* support for the new `Dataset` Data format, removed old `bitext` and `tritext`
+
 # Options
 
 Run
