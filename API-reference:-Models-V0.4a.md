@@ -80,7 +80,19 @@ This is the method that will be called to do the training. Currently the paramet
 
 ## Type 1 & Type 2 models
 
-There are a few variables that should be included  if one wishes to write their own model classes.
+### def loadModel(self, fileName=None)
+
+This method is inherited from `models.modelBase.AlignmentModelBase`. It saves the model to specified `fileName`.
+
+There are two formats when it comes to saved files: `.pkl` and `.pklz`, the latter being the compressed version of the former which is smaller but slower to save and load. If the `fileName` doesn't contain the suffixes above, the default suffix is `.pkl`
+
+### def saveModel(self, fileName=None)
+
+This method is inherited from `models.modelBase.AlignmentModelBase`. It loads the model from `fileName`.
+
+There are two formats when it comes to saved files: `.pkl` and `.pklz`, the latter being the compressed version of the former which is smaller but slower to save and load. If the `fileName` doesn't contain the suffixes above, the method here will assume that it is of `.pkl` format.
+
+There are a also few variables that should be included if one wishes to write their own model classes.
 
 ### self.modelName, str
 
