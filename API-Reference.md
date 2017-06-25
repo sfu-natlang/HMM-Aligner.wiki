@@ -15,7 +15,7 @@ API references of all versions of master branch are also available below:
 
 API references of latest version on our other branches, including develop branch are available below. Please note that due to the fact that this project is still in development, APIs of versions below may change and it may take time for the API references to be updated accordingly.
 
-* [V0.5a feat/export-model](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.5a)
+* [V0.5a feat/feat/dataset](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.5a)
 
 # Current Version (V0.4a)
 
