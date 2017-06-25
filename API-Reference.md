@@ -19,13 +19,15 @@ API references of latest version on our other branches, including develop branch
 
 * V0.5d feat/export-model: The API reference for this branch will not be released separately, as it is included in V0.5a. It's difference with master branch is that it added the function of loading and saving trained models, which can be checked out by `> python aligner.py -h`. The model of this branch is of model API version 0.4a, [which is available here](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Models-V0.4a).
 
-# Explanations of version numbers
+* v0.2c HMM-base: This branch contains outdated code with certain useful ideas that might be used for referencing. It will not be documented.
+
+# Explanation of version numbers
 
 Each individual module of the HMM aligner has its now API versions, which is not related to the internal code but only to the Interfaces. It is normal for different modules that are working together to have different individual API versions. For supported versions or module version dependencies please refer to the individual API reference Wiki pages.
 
 API versions that will not be documented due to the fact that they are early working stages of a different branch (versions ending with `a`) which is documented as development goes on, will be of the following format: `N.Nd`, where `N`s are numbers.
 
-API versions of purely experimental branches that are not likely to be merged directly into master branch will be of the following format: `N.Nc`, where `N`s are numbers.
+API versions of purely experimental branches or branches for archiving purposes that are not likely to be merged directly into master branch will be of the following format: `N.Nc`, where `N`s are numbers.
 
 Also, starting from v0.5a there will be supports of saving and loading trained models, in which case different models might have their own individual "Exporting version". Models can only load from supported versions of saved files. To make it easier to differentiate, this version is stored as `model.version` and is of the following format: `N.Nb`, where `N`s are numbers.
 
