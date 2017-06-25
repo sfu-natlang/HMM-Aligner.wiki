@@ -21,7 +21,7 @@ API references of latest version on our other branches, including develop branch
 
 # Explanations of version numbers
 
-Each individual module of the HMM aligner has its now API versions, which is not related with the internal code but deals only with the Interfaces. It is normal for different modules that are working together to have different individual API versions. For supported or module version dependencies please refer to the individual API reference Wiki pages.
+Each individual module of the HMM aligner has its now API versions, which is not related to the internal code but only to the Interfaces. It is normal for different modules that are working together to have different individual API versions. For supported versions or module version dependencies please refer to the individual API reference Wiki pages.
 
 Also, starting from v0.5a there will be supports of saving and loading trained models, in which case different models might have their own individual "Exporting version". Models can only load from supported versions of saved files. To make it easier to differentiate, this version is stored as `model.version` and is of the following format: `N.Nb`, where `N`s are numbers.
 
