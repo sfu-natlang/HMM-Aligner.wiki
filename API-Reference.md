@@ -19,6 +19,12 @@ API references of latest version on our other branches, including develop branch
 
 * V0.5d feat/export-model: The API reference for this branch will not be released separately, as it is included in V0.5a. It's difference with master branch is that it added the function of loading and saving trained models, which can be checked out by `> python aligner.py -h`. The model of this branch is of model API version 0.4a, [which is available here](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Models-V0.4a).
 
+# Explanations of version numbers
+
+Each individual module of the HMM aligner has its now API versions, which is not related with the internal code but deals only with the Interfaces. It is normal for different modules that are working together to have different individual API versions. For supported or module version dependencies please refer to the individual API reference Wiki pages.
+
+Also, starting from v0.5a there will be supports of saving and loading trained models, in which case different models might have their own individual "Exporting version". Models can only load from supported versions of saved files. To make it easier to differentiate, this version is stored as `model.version` and is of the following format: `N.Nb`, where `N`s are numbers.
+
 # Current Version (V0.4a)
 
 ## Changes (Comparing to 0.3a)
