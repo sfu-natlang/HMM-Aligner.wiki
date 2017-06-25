@@ -13,7 +13,7 @@ API references of all versions of master branch are also available below:
 
 * [V0.1a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.1a)
 
-API references of latest version on our other branches, including develop branch are available below. Please note that due to the fact that this project is still in development, APIs of versions below may change and it may take time for the API references to be updated accordingly.
+API references of latest version in our other branches are (partially)available below. Please note that due to the fact that this project is still in development, these references should be considered as drafts, implementations may change and it may take time for the API references to be updated accordingly.
 
 * [V0.5a feat/dataset](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.5a)
 
