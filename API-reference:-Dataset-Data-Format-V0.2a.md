@@ -71,3 +71,7 @@ It will be stored as:
 
                 [[("Durch", "IN"), ("die", "DT"), ("Nacht", "NN"), ("zu", "TO"), ("Dir", "PRP")],
                  [("Through", "IN"), ("the", "DT"), ("night", "NN"), ("to", "TO"), ("you", "PRP")]] ]
+
+### How to load your dataset?
+
+Please refer to [FileIO v0.3a for more detail](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-FileIO-V0.3a#def-loaddatasetffiles-efiles-alignmentfile-linestoloadsysmaxint).
