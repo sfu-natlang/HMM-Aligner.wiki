@@ -57,8 +57,8 @@ Please note that when loading saved files, the model will check the file's model
 
 * [Alignment Data Format (V0.2a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Alignment-Data-Format-V0.2a)
 
-* [Dataset Data Format (V0.1a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Dataset-Data-Format-V0.1a)
+* [Dataset Data Format (V0.2a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Dataset-Data-Format-V0.2a)
 
-* [FileIO, File Format (V0.2a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-FileIO-V0.2a)
+* [FileIO, File Format (V0.3a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-FileIO-V0.3a)
 
 * [API for Alignment Models (V0.4a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Models-V0.4a)
