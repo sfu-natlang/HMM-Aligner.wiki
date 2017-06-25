@@ -16,7 +16,7 @@ The description here is of module version 0.2a.
 
 # Changes from v0.2a
 
-* Support from Dataset formats including `bitext` and `tritext` is now dropped. All datasets will now use `Dataset`
+* Support of Dataset formats including `bitext` and `tritext` is now dropped. All datasets will now use `Dataset`
 
 # Functions
 
