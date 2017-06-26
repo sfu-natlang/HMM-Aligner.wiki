@@ -19,7 +19,7 @@ API references of latest version in our other branches are (partially)available 
 
 * V0.5d feat/export-model: The API reference for this branch will not be released separately, as it is included in V0.5a. It's difference with master branch is that it added the function of loading and saving trained models, which can be checked out by `> python aligner.py -h`.
 
-* v0.2c HMM-base: This branch contains outdated code with certain useful ideas that might be used for referencing. It will not be documented.
+* V0.2c feat/HMM-base: This branch contains outdated code with certain useful ideas that might be used for referencing. It will not be documented.
 
 # Explanation of version numbers
 
