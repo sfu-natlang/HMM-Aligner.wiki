@@ -31,9 +31,13 @@ Also, starting from v0.5a there will be supports of saving and loading trained m
 
 # Current Version (V0.5a)
 
-## Changes (Comparing to 0.3a)
+## Changes (Comparing to 0.4a)
 
-* support for models v0.3a
+* support for models v0.4a
+
+* added options to load and save trained models.
+
+* support for the new `Dataset` Data format, removed old `bitext` and `tritext`
 
 ## Options
 
@@ -72,12 +76,18 @@ The aligner will search for files that matches the prefix and suffix given above
 
 The descriptions of file formats supported by this version are [here](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-FileIO-V0.2a#file-formats).
 
+## Saved model files
+
+Saved model files are of `.pkl` and `.pklz` formats, with the latter being the compressed version of the former which is smaller in size but usually takes longer to save and load.
+
+Please note that when loading saved files, the model will check the file's modelName (and version if applicable, see API reference for Alignment Models for more detail) to prevent accidentally loading a file for a different model(or unsupported version of current model).
+
 ## Individual modules
 
 * [Alignment Data Format (V0.2a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Alignment-Data-Format-V0.2a)
 
-* [Dataset Data Format (V0.1a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Dataset-Data-Format-V0.1a)
+* [Dataset Data Format (V0.2a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Dataset-Data-Format-V0.2a)
 
-* [FileIO, File Format (V0.2a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-FileIO-V0.2a)
+* [FileIO, File Format (V0.3a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-FileIO-V0.3a)
 
-* [API for Alignment Models (V0.3a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Models-V0.3a)
+* [API for Alignment Models (V0.4a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Models-V0.4a)
