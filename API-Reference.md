@@ -1,9 +1,11 @@
 # Introduction
 On this page one can find the API references of the latest version of master branch.
 
-[API reference(master) V0.4a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.4a)
+[API reference(master) V0.5a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.5a)
 
 API references of all versions of master branch are also available below:
+
+* [V0.5a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.5a)
 
 * [V0.4a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.4a)
 
