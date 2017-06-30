@@ -24,6 +24,8 @@ The description here is of module version 0.4a.
 
 * Removed old `Tritext` and `Bitext` dataset formats, added support for the new `Dataset` format.
 
+* `decodeSentence` replaced `decode` as the method each model needs to implement individually.
+
 # Where do I place the model file (MyModel.py)?
 
 In `src/models/`.
