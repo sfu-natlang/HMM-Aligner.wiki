@@ -17,7 +17,7 @@ API references of all versions of master branch are also available below:
 
 API references of latest version in our other branches are (partially)available below. Please note that due to the fact that this project is still in development, these references should be considered as drafts. Implementations may change overtime and it may take time for the API references to be updated accordingly.
 
-* [V0.5a feat/cython-models](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.5a) The models here are using the same version of APIs as the master branch.
+* [V0.5a feat/memory-test](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.5a) The models here are using the same version of APIs as the master branch.
 
 # Explanation of version numbers
 
