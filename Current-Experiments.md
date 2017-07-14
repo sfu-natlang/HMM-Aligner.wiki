@@ -36,14 +36,14 @@ Target words/tags: [25535, 54]
 
 ### HMM
 
-    Stage1: sec(Python), sec(Cython)
-    Stage2: sec(Python), sec(Cython)
-    Total Time: sec(Python), sec(Cython)
-    Decode: (Python/Cython) sentences per sec
-    Precision =
-    Recall    =
-    AER       =
-    F-score   =
+    Stage1: 204sec(Python), 118sec(Cython)
+    Stage2: 377sec(Python), 292sec(Cython)
+    Total:  581sec(Python), sec(Cython)
+    Decode: 193/210(Python/Cython) sentences per sec
+    Precision = 0.69972164231
+    Recall    = 0.513141107425
+    AER       = 0.407919917562
+    F-score   = 0.592080082438
 
 ### HMM With Alignment Type
 
