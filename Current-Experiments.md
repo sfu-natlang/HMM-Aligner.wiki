@@ -2,7 +2,7 @@
 
 ## 0. Machine
 
-CPU: 3.5 GHz 6-Core Intel Xeon E5
+CPU: 3.5 GHz 6-Core Intel Xeon E5 with 12 MB L3‑Cache(Turbo Boost to 3.9 GHz)
 
 Memory: 32GB 1866 MHz DDR3 ECC
 
