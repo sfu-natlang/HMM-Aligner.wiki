@@ -25,10 +25,10 @@ Target words/tags: [25535, 54]
 
 ### IBM1 With Alignment Type
 
-    Stage1: 580sec(Python), 408sec(Cython)
-    Stage2: 1156sec(Python), sec(Cython)
-    Total Time: 1736sec(Python), sec(Cython)
-    Decode: 138/(Python/Cython) sentences per sec
+    Stage1:  580sec(Python),  408sec(Cython)
+    Stage2: 1156sec(Python),  875sec(Cython)
+    Total:  1736sec(Python), 1283sec(Cython)
+    Decode: 138/177(Python/Cython) sentences per sec
     Precision = 0.589088914377
     Recall    = 0.502381559922
     AER       = 0.457708816306
