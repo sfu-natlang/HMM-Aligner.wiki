@@ -47,9 +47,11 @@ Target words/tags: [25535, 54]
 
 ### HMM With Alignment Type
 
-    Stage1.1: 150sec(Python),  75sec(Cython); Stage1.2:  687sec(Python), 503sec(Cython)
-    Stage2.1: 200sec(Python), 120sec(Cython); Stage2.2: 1202sec(Python), 917sec(Cython)
-    Total Time: 2239sec(Python), 1615sec(Cython)
+    Stage1.1: 150sec(Python),    75sec(Cython)
+    Stage1.2: 687sec(Python),   503sec(Cython)
+    Stage2.1: 200sec(Python),   120sec(Cython)
+    Stage2.2: 1202sec(Python),  917sec(Cython)
+    Total:    2239sec(Python), 1615sec(Cython)
     Decode: 87/106(Python/Cython) sentences per sec
     Precision = 0.72647484167
     Recall    = 0.619545802501
