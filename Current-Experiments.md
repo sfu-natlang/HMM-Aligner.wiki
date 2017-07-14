@@ -57,3 +57,59 @@ Target words/tags: [25535, 54]
     Recall    = 0.619545802501
     AER       = 0.331236945394
     F-score   = 0.668763054606
+
+## 2. Experiments with Toutanova(2002) models on Chinese/English datasets
+
+The following experiments used the exact same dataset as above.
+
+Datasize: 20k sentences for training, 2k sentences for testing.
+
+Source words/tags: [48549, 33]
+
+Target words/tags: [25535, 54]
+
+### Toutanova1: POS Tags for translation probability
+
+    Stage1: 125sec(Cython)
+    Stage2:  76sec(Cython)
+    Stage3: sec(Cython)
+    Total: 2239sec(Python), 1615sec(Cython)
+    Decode: 87/106(Python/Cython) sentences per sec
+    Precision = 0.72647484167
+    Recall    = 0.619545802501
+    AER       = 0.331236945394
+    F-score   = 0.668763054606
+
+### Toutanova2: POS Tags for translation probability
+
+    Stage1:  75sec(Cython)
+    Stage2: 503sec(Cython)
+    Total: 2239sec(Python), 1615sec(Cython)
+    Decode: 87/106(Python/Cython) sentences per sec
+    Precision = 0.72647484167
+    Recall    = 0.619545802501
+    AER       = 0.331236945394
+    F-score   = 0.668763054606
+
+### Toutanova3: POS Tags for translation probability
+
+    Stage1:  75sec(Cython)
+    Stage2: 503sec(Cython)
+    Total: 2239sec(Python), 1615sec(Cython)
+    Decode: 87/106(Python/Cython) sentences per sec
+    Precision = 0.72647484167
+    Recall    = 0.619545802501
+    AER       = 0.331236945394
+    F-score   = 0.668763054606
+
+### NULL Extension in Translation Model
+
+    Stage1:  75sec(Cython)
+    Stage2: 503sec(Cython)
+    Total: 2239sec(Python), 1615sec(Cython)
+    Decode: 87/106(Python/Cython) sentences per sec
+    Precision = 0.72647484167
+    Recall    = 0.619545802501
+    AER       = 0.331236945394
+    F-score   = 0.668763054606
+
