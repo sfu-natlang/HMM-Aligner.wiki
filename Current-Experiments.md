@@ -82,14 +82,14 @@ Target words/tags: [25535, 54]
 
 ### Toutanova2: POS Tags for translation probability
 
-    Stage1: sec(Cython)
-    Stage2: sec(Cython)
-    Total: sec(Cython)
-    Decode: sentences per sec
-    Precision = 
-    Recall    = 
-    AER       = 
-    F-score   = 
+    Stage1: 126sec(Cython)
+    Stage2: 941sec(Cython)
+    Total: 1067sec(Cython)
+    Decode: 145 sentences per sec
+    Precision = 0.679543459175
+    Recall    = 0.510206685379
+    AER       = 0.417175753307
+    F-score   = 0.582824246693
 
 ### Toutanova3: POS Tags for translation probability
 
