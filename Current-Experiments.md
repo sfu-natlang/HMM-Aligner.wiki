@@ -1,0 +1,57 @@
+# Current Experiments
+
+## 0. Machine
+
+CPU: 3.5 GHz 6-Core Intel Xeon E5
+
+Memory: 32GB 1866 MHz DDR3 ECC
+
+## 1. Experiments on Chinese/English datasets
+
+Datasize: 20k sentences for training, 2k sentences for testing.
+
+Source words/tags: [48549, 33]
+
+Target words/tags: [25535, 54]
+
+### IBM1
+
+    Time: 197sec(Python), 133sec(Cython)
+    Decode: 898/1243(Python/Cython) sentences per sec
+    Precision = 0.508552336309
+    Recall    = 0.433699072893
+    AER       = 0.531847499254
+    F-score   = 0.468152500746
+
+### IBM1 With Alignment Type
+
+    Stage1: 580sec(Python), 408sec(Cython)
+    Stage2: 1156sec(Python), sec(Cython)
+    Total Time: 1736sec(Python), sec(Cython)
+    Decode: 138/(Python/Cython) sentences per sec
+    Precision = 0.589088914377
+    Recall    = 0.502381559922
+    AER       = 0.457708816306
+    F-score   = 0.542291183694
+
+### HMM
+
+    Stage1: sec(Python), sec(Cython)
+    Stage2: sec(Python), sec(Cython)
+    Total Time: sec(Python), sec(Cython)
+    Decode: (Python/Cython) sentences per sec
+    Precision =
+    Recall    =
+    AER       =
+    F-score   =
+
+### HMM With Alignment Type
+
+    Stage1.1: sec(Python), sec(Cython)       ; Stage1.2: sec(Python), sec(Cython)
+    Stage2.1: sec(Python), sec(Cython)       ; Stage2.2: sec(Python), sec(Cython)
+    Total Time: sec(Python), sec(Cython)
+    Decode: (Python/Cython) sentences per sec
+    Precision =
+    Recall    =
+    AER       =
+    F-score   =
