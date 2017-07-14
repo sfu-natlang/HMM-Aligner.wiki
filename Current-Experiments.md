@@ -104,11 +104,11 @@ Target words/tags: [25535, 54]
 
 ### NULL Extension in Translation Model
 
-    Stage1: sec(Cython)
-    Stage2: sec(Cython)
-    Total: sec(Cython)
-    Decode: sentences per sec
-    Precision = 
-    Recall    = 
-    AER       = 
-    F-score   = 
+    Stage1: 130sec(Cython)
+    Stage2: 356sec(Cython)
+    Total:  486sec(Cython)
+    Decode: 167 sentences per sec
+    Precision = 0.732126891027
+    Recall    = 0.435293867483
+    AER       = 0.454026590567
+    F-score   = 0.545973409433
