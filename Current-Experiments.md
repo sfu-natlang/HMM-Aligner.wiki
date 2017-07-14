@@ -73,43 +73,42 @@ Target words/tags: [25535, 54]
     Stage1: 125sec(Cython)
     Stage2:  76sec(Cython)
     Stage3: sec(Cython)
-    Total: 2239sec(Python), 1615sec(Cython)
-    Decode: 87/106(Python/Cython) sentences per sec
-    Precision = 0.72647484167
-    Recall    = 0.619545802501
-    AER       = 0.331236945394
-    F-score   = 0.668763054606
+    Total: sec(Cython)
+    Decode: sentences per sec
+    Precision = 
+    Recall    = 
+    AER       = 
+    F-score   = 
 
 ### Toutanova2: POS Tags for translation probability
 
-    Stage1:  75sec(Cython)
-    Stage2: 503sec(Cython)
-    Total: 2239sec(Python), 1615sec(Cython)
-    Decode: 87/106(Python/Cython) sentences per sec
-    Precision = 0.72647484167
-    Recall    = 0.619545802501
-    AER       = 0.331236945394
-    F-score   = 0.668763054606
+    Stage1: sec(Cython)
+    Stage2: sec(Cython)
+    Total: sec(Cython)
+    Decode: sentences per sec
+    Precision = 
+    Recall    = 
+    AER       = 
+    F-score   = 
 
 ### Toutanova3: POS Tags for translation probability
 
-    Stage1:  75sec(Cython)
-    Stage2: 503sec(Cython)
-    Total: 2239sec(Python), 1615sec(Cython)
-    Decode: 87/106(Python/Cython) sentences per sec
-    Precision = 0.72647484167
-    Recall    = 0.619545802501
-    AER       = 0.331236945394
-    F-score   = 0.668763054606
+    Stage1: sec(Cython)
+    Stage2: sec(Cython)
+    Total: sec(Cython)
+    Decode: sentences per sec
+    Precision = 
+    Recall    = 
+    AER       = 
+    F-score   = 
 
 ### NULL Extension in Translation Model
 
-    Stage1:  75sec(Cython)
-    Stage2: 503sec(Cython)
-    Total: 2239sec(Python), 1615sec(Cython)
-    Decode: 87/106(Python/Cython) sentences per sec
-    Precision = 0.72647484167
-    Recall    = 0.619545802501
-    AER       = 0.331236945394
-    F-score   = 0.668763054606
-
+    Stage1: sec(Cython)
+    Stage2: sec(Cython)
+    Total: sec(Cython)
+    Decode: sentences per sec
+    Precision = 
+    Recall    = 
+    AER       = 
+    F-score   = 
