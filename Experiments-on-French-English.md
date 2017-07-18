@@ -18,7 +18,7 @@ Target words/tags: [38319]
 
 The table below shows the Average Error Rate.
 
-All are trained with cHMM model, with fully trained IBM model 1 translation table(10 iterations, limited data) as the initial values.
+All are trained with cHMM model, with fully trained IBM model 1 translation table(10 iterations, same data as HMM) as the initial values.
 
 | Data\Iter 	| 1  	| 2  	| 3  	| 4  	| 5  	| 6 	| 7 	| 8  	| 9 	| 10  	|
 |---		|---	|---	|---	|---	|---	|---	|---	|---	|---	|---	|
