@@ -18,6 +18,8 @@ Target words/tags: [38319]
 
 The table below shows the Average Error Rate.
 
+All are trained with cHMM model.
+
 | Data\Iter 	| 1  	| 2  	| 3  	| 4  	| 5  	| 6 	| 7 	| 8  	| 9 	| 10  	|
 |---		|---	|---	|---	|---	|---	|---	|---	|---	|---	|---	|
 | 10% 		| 0.6503| 0.4608| 0.4158| 0.4094| 0.4063| 0.4023| 0.3974| 0.3969| 0.3982| 0.3987|
