@@ -16,7 +16,7 @@ Target words/tags: [38319]
 
 ## 2. Results
 
-The table below shows the Average Error Rate.
+The table below shows the Alignment Error Rate.
 
 All are trained with cHMM model.
 
