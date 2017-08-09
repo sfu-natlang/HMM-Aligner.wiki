@@ -72,3 +72,35 @@ Suppose one doesn't think that it is necessary to run IBM1 the same amount of it
 
             self.baumWelch(dataset, iterations=iterations, index=1)
 
+Note that at the end of this training sequence, the translation table trained on POS tags is still `self.t`. If one wishes to have tables of multiple indices, one has to choose somewhere else. For example, after training this model:
+
+    from models.HMM import AlignmentModel as Base
+    from models.IBM1 import AlignmentModel as IBM1
+
+    class AlignmentModel(Base):
+        def train(self, dataset, iterations):
+            dataset = self.initialiseLexikon(dataset)
+
+            alignerIBM1 = AlignerIBM1()
+            alignerIBM1.sharedLexikon(self)
+            alignerIBM1.initialiseBiwordCount(dataset)
+            alignerIBM1.EM(dataset, 3, index=1)
+
+            self.t = alignerIBM1.t
+            self.initialiseBiwordCount(dataset)
+
+            self.baumWelch(dataset, iterations=iterations, index=1)
+
+            self.t2 = self.t
+            
+            alignerIBM1 = AlignerIBM1()
+            alignerIBM1.sharedLexikon(self)
+            alignerIBM1.initialiseBiwordCount(dataset)
+            alignerIBM1.EM(dataset, 3, index=0)
+
+            self.t = alignerIBM1.t
+            self.initialiseBiwordCount(dataset)
+
+            self.baumWelch(dataset, iterations=iterations, index=0)
+
+The translation table for POS tags will be stored in `self.t2`, and for FORM it is in `self.t`
