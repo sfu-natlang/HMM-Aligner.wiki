@@ -48,3 +48,27 @@ Then, BaumWelch algorithm is called, and the HMM model is trained
 # Training with Index
 
 The default training index in `IBM1` and `HMM` model is 0, which means training will be done on FORM(original text) of the dataset. If index is set to 1, training will be done on POS tags. Should one wish to include more information, it can also be done by setting the index. For details on the dataset format and how indices work, please refer to [Dataset Format V0.2a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Dataset-Data-Format-V0.2a).
+
+# Your own models with customised training sequence
+
+This is an example of using the HMM model.
+
+Suppose one doesn't think that it is necessary to run IBM models the same amount of iterations to initialise the HMM's translation table and wishes to train on index=1 (POS Tags), it can be easily done by the following code:
+
+    from models.HMM import AlignmentModel as Base
+    from models.IBM1 import AlignmentModel as IBM1
+
+    class AlignmentModel(Base):
+        def train(self, dataset, iterations):
+            dataset = self.initialiseLexikon(dataset)
+
+            alignerIBM1 = AlignerIBM1()
+            alignerIBM1.sharedLexikon(self)
+            alignerIBM1.initialiseBiwordCount(dataset)
+            alignerIBM1.EM(dataset, 3, index=1)
+
+            self.t = alignerIBM1.t
+            self.initialiseBiwordCount(dataset)
+
+            self.baumWelch(dataset, iterations=iterations, index=1)
+
