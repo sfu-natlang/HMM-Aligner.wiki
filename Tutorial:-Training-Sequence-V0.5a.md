@@ -1,6 +1,6 @@
 # Introduction
 
-This tutorial works with Alignment Model version V0.5a
+This tutorial works with Alignment Model version V0.5a.
 
 The Aligner aims at providing an easy to use interface for people to implement their own HMM models to do word alignment. But how does it work?
 
