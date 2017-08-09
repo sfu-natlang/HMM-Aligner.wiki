@@ -6,6 +6,8 @@ The description here is of main version 0.6a.
 
 # Changes (Comparing to 0.5a)
 
+* added support to Models v0.4a.
+
 * added options to do parallel intersection training.
 
 * added options to display alignment scores and figures.
@@ -63,4 +65,4 @@ Please note that when loading saved files, the model will check the file's model
 
 * [FileIO, File Format (V0.3a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-FileIO-V0.3a)
 
-* [API for Alignment Models (V0.4a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Models-V0.4a)
+* [API for Alignment Models (V0.5a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Models-V0.5a)
