@@ -6,8 +6,6 @@ The description here is of main version 0.6a.
 
 # Changes (Comparing to 0.5a)
 
-* support for models v0.Xa
-
 * added options to do parallel intersection training.
 
 * added options to display alignment scores and figures.
