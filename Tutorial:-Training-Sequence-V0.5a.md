@@ -6,7 +6,7 @@ The Aligner aims at providing an easy to use interface for people to implement t
 
 # Workflow
 
-Here is the workflow:
+Here is the workflow for HMMWithAlignmentType:
 
 ![](https://github.com/sfu-natlang/HMM-Aligner/blob/master/support/workflow.png)
 
