@@ -6,7 +6,7 @@ The description here is of main version 0.6a.
 
 # Changes (Comparing to 0.5a)
 
-* added support to Models v0.4a.
+* added support to Models v0.5a.
 
 * added options to do parallel intersection training.
 
