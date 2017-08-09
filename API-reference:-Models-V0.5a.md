@@ -8,7 +8,7 @@ The description here is of module version 0.5a.
 
 # Dependency
 
-* [Alignment Data Format (V0.2a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Alignment-Data-Format-V0.1a)
+* [Alignment Data Format (V0.2a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Alignment-Data-Format-V0.2a)
 
 * [Dataset Data Format (V0.2a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Dataset-Data-Format-V0.2a)
 
