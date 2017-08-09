@@ -53,7 +53,7 @@ The default training index in `IBM1` and `HMM` model is 0, which means training 
 
 This is an example of using the HMM model.
 
-Suppose one doesn't think that it is necessary to run IBM models the same amount of iterations to initialise the HMM's translation table and wishes to train on index=1 (POS Tags), it can be easily done by the following code:
+Suppose one doesn't think that it is necessary to run IBM1 the same amount of iterations to initialise the HMM's translation table and wishes to train on index=1 (POS Tags), it can be easily done by the following code:
 
     from models.HMM import AlignmentModel as Base
     from models.IBM1 import AlignmentModel as IBM1
