@@ -1,0 +1,50 @@
+# Introduction
+
+The Aligner aims at providing an easy to use interface for people to implement their own HMM models to do word alignment. But how does it work?
+
+# Workflow
+
+Here is the workflow:
+
+![](https://github.com/sfu-natlang/HMM-Aligner/blob/master/support/workflow.png)
+
+As one can see, every model has its own training sequence. In the above image one finds the sequence for HMMWithAlignmentType, in which IBM model 1 is used to initialise HMM model's translation probability table, and then HMM models is run on first POS Tags, then FORM.
+
+# Get Started!
+
+In this example, we'll be looking at the baseline HMM model, as it is simple
+
+In every model file, there is a class named `AlignmentModel`, and the training sequence is defined in `AlignmentModel.train`. In the case of baseline HMM, it looks like this:
+
+    class AlignmentModel(Base):
+        def train(self, dataset, iterations):
+            dataset = self.initialiseLexikon(dataset)
+
+            alignerIBM1 = AlignerIBM1()
+            alignerIBM1.sharedLexikon(self)
+            alignerIBM1.initialiseBiwordCount(dataset)
+            alignerIBM1.EM(dataset, iterations)
+            self.t = alignerIBM1.t
+
+            self.baumWelch(dataset, iterations=iterations)
+
+Let's take it apart, shall we? The first line in `AlignmentModel.train ` initialises the dictionary and replaces the text in the dataset with indices. After that, the AlignmentModel will have a dictionary stored inside. To allow other models to use this same dictionary, `alignerIBM1.sharedLexikon(self)` is called. Note that this function is merely creating a reference in `alignerIBM1` to the dictionary, meaning that any changes of the dictionary affects both models.
+
+Then, the training on IBM1 model is performed, by calling:
+
+    alignerIBM1.initialiseBiwordCount(dataset)
+    alignerIBM1.EM(dataset, iterations)
+
+The first line initialises `alignerIBM1`'s translation probability table (`alignerIBM1.t`), and the second line performs the actual training.
+
+After the IBM 1 is trained, we use `alignerIBM1`'s translation probability table (`alignerIBM1.t`) as initial values of the HMM model. It is done by:
+
+    self.t = alignerIBM1.t
+
+Then, BaumWelch algorithm is called, and the HMM model is trained
+
+    self.baumWelch(dataset, iterations=iterations)
+
+# Training with Index
+
+The default training index in `IBM1` and `HMM` model is 0, which means training will be done on FORM(original text) of the dataset. If index is set to 1, training will be done on POS tags. Should one wish to include more information, it can also be done by setting the index. For details on the dataset format and how indices work, please refer to [Dataset Format V0.2a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Dataset-Data-Format-V0.2a).
