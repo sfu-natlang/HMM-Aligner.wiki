@@ -1,9 +1,11 @@
 # Introduction
 On this page one can find the API references of the latest version of master branch.
 
-[API reference(master) V0.5a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.5a)
+[API reference(master) V0.6a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.6a)
 
 API references of all versions of master branch are also available below:
+
+* [V0.6a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.6a)
 
 * [V0.5a](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Main-V0.5a)
 
@@ -31,15 +33,15 @@ API versions of purely experimental branches or branches for archiving purposes 
 
 Also, starting from v0.5a there will be supports of saving and loading trained models, in which case different models might have their own individual "Exporting version". Models can only load from supported versions of saved files. To make it easier to differentiate, this version is stored as `model.version` and is of the following format: `N.Nb`, where `N`s are numbers.
 
-# Current Version (V0.5a)
+# Current Version (V0.6a)
 
-## Changes (Comparing to 0.4a)
+## Changes (Comparing to 0.5a)
 
-* support for models v0.4a
+* added support to Models v0.5a.
 
-* added options to load and save trained models.
+* added options to do parallel intersection training.
 
-* support for the new `Dataset` Data format, removed old `bitext` and `tritext`
+* added options to display alignment scores and figures.
 
 ## Options
 
@@ -82,6 +84,8 @@ The descriptions of file formats supported by this version are [here](https://gi
 
 Saved model files are of `.pkl` and `.pklz` formats, with the latter being the compressed version of the former which is smaller in size but usually takes longer to save and load.
 
+For intersection trained models, the models will be saved as two files, for uncompressed: ".pkl" and ".rev.pkl", or for compressed: ".pklz" and ".rev.pklz".
+
 Please note that when loading saved files, the model will check the file's modelName (and version if applicable, see API reference for Alignment Models for more detail) to prevent accidentally loading a file for a different model(or unsupported version of current model).
 
 ## Individual modules
@@ -92,4 +96,4 @@ Please note that when loading saved files, the model will check the file's model
 
 * [FileIO, File Format (V0.3a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-FileIO-V0.3a)
 
-* [API for Alignment Models (V0.4a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Models-V0.4a)
+* [API for Alignment Models (V0.5a)](https://github.com/sfu-natlang/HMM-Aligner/wiki/API-reference:-Models-V0.5a)
